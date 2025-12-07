@@ -1,0 +1,12 @@
+2025-06-05 01:46:00 - Face authenticated: PL
+2025-06-05 01:46:41 - Face authenticated: PL
+2025-06-05 01:52:17 - Face authenticated: PL
+2025-06-05 01:53:06 - Face authenticated: PL
+2025-06-05 01:53:44 - Face authenticated: PL
+2025-06-05 10:23:33 - Face authenticated: PL
+2025-06-05 10:27:44 - Face authenticated: PL
+2025-06-05 10:38:21 - Face authenticated: Unknown
+2025-06-05 11:05:01 - Face authenticated: PL
+2025-06-07 11:35:09 - Face authenticated: pham yen
+2025-06-07 11:37:16 - Face authenticated: pham yen
+2025-06-07 11:39:40 - Face authenticated: pham yen
